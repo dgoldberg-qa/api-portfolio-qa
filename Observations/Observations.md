@@ -1,6 +1,6 @@
 ## OBS-001
 
-**Observarion:**
+**Observation:**
 
 API accepts invalid email format during user creation.
 
@@ -19,7 +19,7 @@ JSONPlaceholder is a testing API and does not behave like a real API.
 
 ## OBS-002
 
-**Observarion:**
+**Observation:**
 
 Data changes are not saved.
 
