@@ -38,7 +38,7 @@ Postman
 - Status codes
 - JSON validation
 - Required fields
-- Responce values
+- Response values
 - Response time validation
 - CRUD operations
 
